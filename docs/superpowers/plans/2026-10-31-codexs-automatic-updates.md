@@ -2115,3 +2115,174 @@ Under standing project Git/CI authorization, exactly one POST started [final arc
 After the user reports completion, require plan, quick and final-evidence success at this exact attempt/controller. Authenticate the small resulting evidence artifact, its digest and exact three canonical JSON files; match all eight suites, ten final frozen locators, pre-evidence/formatter bindings, manifest contract and actual archive hash/bytes. The hosted final job must authenticate the draft's exact four distribution files. Do not mark updated-runtime archive acceptance or full Task 11 complete from the bundle receipt alone. Production activation/signing, separately scoped latest-version integration and Task 12 global enrollment/caller-directory checks remain pending.
 
 Ignored proof uses `task11-acceptance-enrollment-green-{bundle-verified,final-preflight,evidence-input,evidence-dispatch,evidence-resolver,evidence-admission}.json` plus label-specific intent/response/identity records; earlier proof is preserved. Only this master plan changes for progress publication, with the unrelated older-plan edit and untracked design left byte-for-byte intact. The user watches CI; do not continuously poll.
+
+### Task 11 updated-runtime archive acceptance completed; native-port route selected - 2026-11-29
+
+Verified [final evidence run 46270960038](https://github.com/TK-06/codexs/actions/runs/46270960038), attempt 1, exact controller `40963fb30166a104796c33b1a80adabf903e15b3`: plan, quick and final-evidence job `141377248842` succeeded. Actual quick output again reports 853 Node tests across all 15 required files, zero failures/cancellations/skips/todos, archive 23, coordinator 18, enrollment 20 and installer 46. Final artifact `15314384414` is 5,108 bytes, SHA256 `86b92f94538f97db03844014e167f8dec8c2d8c8f5edd687a21924a9858f5400`. Authenticated its exact run/job/upload/digest and exactly three canonical JSON files: `archive.json`, `evidence.json`, `manifest-base.json`.
+
+The hosted collector authenticated the draft's exact four distribution files and hashed the real inner archive. The resulting archive is **173,075,772 bytes**, SHA256 `e51b246bc67f89a65ceb72c18d1d81b4a2ebce9d08ec051f21a3845dec84d8bb`, matching the earlier accepted bundle receipt, manifest base and final archive JSON. Checked all eight suites, ten exact frozen locators, schema/identity/target/version contracts and the embedded pre-evidence inventory entry. Its SHA256 remains `81cf5edb19381ef85b8c6b7a9f60253371929baf79b0099cbe53820b8e7f785b`, with the original formatter distribution binding intact. No later accompanying quick receipt was substituted. A sequence-1 envelope was used only for schema validation; it allocates no release sequence and is never published.
+
+Measured accepted suites: quick 77, installer 46, updater 914, feature 150, full 6,004 with only the eight approved ignores, config 403, formatter 3,200 and bundle 40. Every suite has exit 0 and zero failures. Bundle included all 25 e2e tests plus 15 smoke assertions and 12 completed fixture cleanups. Rechecked eleven artifact metadata/digests/lifetimes; earliest expiry is 2026-12-04 08:49:19 UTC. Task 11B/11C acceptance for this reviewed runtime is now complete. Full Task 11 activation and Task 12 remain incomplete. Full decoded/final proof is ignored `task11-acceptance-enrollment-green-final-{decoded,verification}.json`; no local native archive was executed.
+
+Fresh official discovery still selects [Codex 0.172.0](https://github.com/openai/codex/releases/tag/rust-v0.172.0), immutable source `3d86e43b075adeba2193ec5c22ac92f55afd82e6`; matching npm main `0.172.0` and Windows helper `0.172.0-win32-x64` pass the existing `selectUpstream` validation with their published SRI. The accepted 0.166.0 ZIP is retained as historical acceptance, not advertised as latest. Production main remains `9b67ddf24c9c8642ceca2f263d4a3f23c14b8798`; repository variables and secret-name inventory both have total count zero, so activation flags and trust setup are absent. No secret values were read or keys generated.
+
+Reviewed the pinned official provider [contract](https://github.com/openai/codex/blob/3d86e43b075adeba2193ec5c22ac92f55afd82e6/codex-rs/skills/src/assets/samples/create-statusline/references/statusline.d.ts) and reader. It uses MCP resource snapshots and structured UI trees, with a one-second resource deadline and a one-second delay after each successful read; failure retires polling until reselection. The snapshot lacks the current command payload's compaction count, matching active-time speed data and footer width. It supplies useful native cost/cache-write fields, but adding metrics is outside this version port. The user explicitly selected **port the existing fork and preserve metrics**, retaining the approved architecture; no MCP adapter or replacement client will be built in this phase.
+
+Read-only context comparison found **61 current overlay paths**: 33 have their old context present, 23 need context review, and five are feature files absent upstream as expected. There are no missing old upstream paths or new-file collisions in this audit. These are context matches, not proof of clean Git application. The historical 55-path count describes the earlier freeze; approved subsequent additions are present in the actual metadata. Preserve all 61, and propose the one additional native reader path below for explicit command/provider ownership.
+
+The official source pins Rust **1.99.1**; current workflow and receipt validation pin 1.95.0. The existing pinned setup action also hard-codes 1.95.0 and does not define a toolchain input, so editing only `with.toolchain` would fail. Verified replacement action SHA `263313d2989f864a2b8613f97277288638e7d8f8` hard-codes 1.99.1. The following scoped plan includes the real action pin, every command/cache/guard boundary and source-bound historical evidence compatibility. No workflow/native/product source has been edited during planning.
+
+### Task 11D: Port the complete command footer to current stable 0.172.0
+
+> **For agentic workers:** Continue using superpowers:executing-plans inline after plan/File Map approval; preserve the existing execution method. Read the approved automatic-updates spec and this master plan. Native compile/test/format execution is hosted only.
+
+**Goal:** Produce an independently accepted 0.172.0 native candidate and exact bundle/archive evidence while preserving every currently supported command-footer metric, configuration behavior, editor customization, launch/cwd contract and process-cleanup guarantee.
+
+**Architecture:** Reapply and adapt the audited native overlay in a new isolated checkout. Keep the current command payload and existing formatter source unchanged. Upgrade only the trusted CI/evidence Rust compatibility boundary needed by the official source. Reuse the current updater, publisher, packaging and acceptance workflows; production activation remains Task 11 Steps 5-6.
+
+**Spec:** `docs/superpowers/specs/2026-10-31-codexs-automatic-updates-design.md`, especially Hosted upstream integration, Non-goals, Delivery stages and Verification. The user's 2026-11-29 route selection reaffirms its native-fork architecture; it does not approve the implementation File Map below.
+
+**Pinned inputs and constraints:**
+
+| Item | Exact input |
+| --- | --- |
+| Official stable tag/source | `rust-v0.172.0` / `3d86e43b075adeba2193ec5c22ac92f55afd82e6` |
+| Starting trusted controller | `40963fb30166a104796c33b1a80adabf903e15b3`; later task commits produce the actual final controller SHA |
+| Starting overlay | base `6ff1e1ca3b30fc8b914720681fcf5fe62e95f856`, accepted native `551e7205dd94d4cbe8e02bf9e4c9974994066a0c`, patch SHA256 `fc72e46976e4615b4999bae6349a1543ec18dd7581ec805b51ed8b88f06b072e` |
+| Formatter/product | `14f08198418da204a1bedf846f725c41df8ab4ef` / 2.2.32; codexs product 1.0.0 |
+| Official packages | `@openai/codex@0.172.0` and `@openai/codex@0.172.0-win32-x64`; require the validated Windows alias and captured published SRI |
+| Hosted compiler/formatter | Rust 1.99.1; setup action `dtolnay/rust-toolchain@263313d2989f864a2b8613f97277288638e7d8f8` |
+| Native checkout/branch | New `codex-rs/target/codexs-automatic-updates-20261031/port-0.172.0` under the existing Codex checkout; `automation/upstream/0.172.0-initial-port` |
+| Controller branch | Existing `automation/update-controller-initial`; do not switch or replace either old native checkout |
+| Safety/acceptance | One Cargo job, release/locked, LTO off, debug zero, TUI opt1, INSTA_UPDATE=no; retain disk/memory/deadline guards, serial cases and parallel independent jobs |
+
+Recheck stable discovery before execution and publication. If it no longer selects this exact tag/SHA, preserve this plan and propose the new immutable target rather than silently retargeting. Keep the accepted 0.166.0 archive unchanged. No local Rust/system installation, real CLI invocation, new metrics, multiline work, editor redesign, official Codex replacement, user-config/PATH write, main activation, key provisioning or release publication belongs to 11D.
+
+**Proposed exact File Map - approval required before implementation.** Native paths are relative to the new isolated Codex checkout. Carry only the existing feature/fixture delta into these files; all expected upstream snapshots are read-only. The one new ownership seam is `chatwidget/statusline_reader.rs`. A required path outside this map requires a concrete expansion before any edit.
+
+| Native file | Responsibility |
+| --- | --- |
+| `codex-rs/Cargo.lock` | Port existing feature/fixture delta |
+| `codex-rs/cli/src/main.rs` | Port existing feature/fixture delta |
+| `codex-rs/config/src/project_trust.rs` | Port existing feature/fixture delta |
+| `codex-rs/config/src/project_trust_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/Cargo.toml` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/agent_center/rows.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/agents_overview_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/config_persistence.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/daemon_menu.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/daemon_menu_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/empty_state_animation_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/event_dispatch.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/startup.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/test_support.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/tests/active_reconnect_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/tests/background_exit_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/tests/safety_buffering.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/tests/session_lifecycle_requests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/tests/startup_defaults_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/tests/startup_frame_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/tests/startup_warnings_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app/turn_tips_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/app_event.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/bottom_pane/chat_composer.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/bottom_pane/chat_composer/reconnect_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/bottom_pane/chat_composer/status_surface.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/bottom_pane/chat_composer/vim_search_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/bottom_pane/command_popup.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/bottom_pane/mod.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/constructor.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/protocol.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/session_flow.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/status_controls.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/status_line_command_glue.rs` | Recreate existing command feature module |
+| `codex-rs/tui/src/chatwidget/status_line_command_integration_tests.rs` | Recreate existing command feature module |
+| `codex-rs/tui/src/chatwidget/status_surfaces.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/statusline_reader.rs` | Proposed new scope: command/MCP reader ownership |
+| `codex-rs/tui/src/chatwidget/tests/app_server.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/tests/helpers.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/tests/history_replay.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/tests/plan_mode.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/tests/popups_and_settings.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/tests/slash_commands.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/chatwidget/tests/status_and_layout.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/custom_terminal.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/history_cell/notices.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/history_cell/session.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/history_cell/tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/lib.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/local_settings.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/startup_draft_layout_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/startup_draft_tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/status/card.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/status/rate_limits.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/status/tests.rs` | Port existing feature/fixture delta |
+| `codex-rs/tui/src/status_line_command.rs` | Recreate existing command feature module |
+| `codex-rs/tui/src/status_line_command_smoke.rs` | Recreate existing command feature module |
+| `codex-rs/tui/src/status_line_command_tests.rs` | Recreate existing command feature module |
+| `codex-rs/tui/src/update_prompt.rs` | Port existing feature/fixture delta |
+
+Controller edits are limited to these seven already-owned files, plus this master plan in the formatter checkout:
+
+| Controller file | Responsibility |
+| --- | --- |
+| `.github/workflows/codexs-statusline.yml` | Pinned Rust install, actual invocations, formatting/preflight/quick guards, diagnostics and compiler cache identities |
+| `codexs/release/workflow.test.cjs` | Execute the real workflow boundary and reject inconsistent pins, invocations or loosened guards |
+| `codexs/release/evidence.cjs` | Require active Rust 1.99.1 evidence while retaining source-bound legacy 1.95.0 receipt validation |
+| `codexs/release/evidence.test.cjs` | Synthetic current/legacy toolchain evidence and substitution/filtered-suite rejection |
+| `codexs/test-support/update-fixtures.cjs` | Optional version/upstream/toolchain inputs for synthetic evidence; retain old fixture behavior |
+| `codexs/upstream/overlay.json` | New base/native identities, sorted actual native delta, preserved formatter/suite policy |
+| `codexs/upstream/overlay.patch` | Regenerated complete feature delta against the new immutable upstream |
+
+Read-only owners include `codexs/upstream/{upstream.cjs,upstream.test.cjs}`, all release/update/install modules and tests, the unchanged formatter, and official `codex-rs/{Cargo.toml,rust-toolchain.toml}`. Preserve the existing overlay byte rule. Scratch proof stays in this plan's ignored workspace with a distinct `task11-port172-*` prefix; do not overwrite 11B/11C evidence.
+
+**Review Focus and owners:**
+
+1. A new release/tag or toolchain drift must stop a mismatched port instead of relabeling it latest (D1/D4).
+2. A setup action that ignores an input must not leave install/invocation/evidence/cache pins inconsistent (D1).
+3. The configured command and official MCP provider must not overwrite each other; turning the command off restores upstream behavior without deleting the saved provider selection (D2).
+4. Thread changes/replay/late-reset counters and resized footer geometry must retain truthful token/speed/compaction data and usable input (D2).
+5. New-candidate full/config suites must not reuse 0.166.0 native evidence, hide unknown ignores, lose assertions or bless changed snapshots (D3/D4).
+
+#### D1: Prove the trusted Rust compatibility boundary
+
+**Interfaces:** Preserve `collectEvidence({candidate,formatter,runs},github)` and `collectPreBundleEvidence(...)`. Extend only the existing synthetic helper to `evidenceFixture({ version = '0.166.0', upstreamSha = '6ff1e1ca3b30fc8b914720681fcf5fe62e95f856', rustToolchain = '1.95.0' } = {})`. Its identities and data remain synthetic, apart from that public immutable upstream pin. Keep its returned `input/github/replaceFiles` interfaces and legacy default behavior; pass the pinned 0.172.0 source and 1.99.1 explicitly in current-toolchain fixtures. Receipt JSON schemas, release protocol and native-reuse locators do not change.
+
+- [ ] **D1.1 - approval/start:** Obtain review of this subsection and its exact 62-native/seven-controller File Map. Snapshot both checkout/index states and preserve the user's unrelated documentation hashes. Do not implement on main. Re-run official stable/package/toolchain identity validation; expected exact inputs are the table above. Stop target drift, package-layout mismatch or unsupported prerequisites.
+- [ ] **D1.2 - tests first:** In the mapped workflow/evidence tests, add `current-candidate workflow consistently uses Rust 1.99.1`, `current 0.172.0 evidence rejects Rust 1.95.0 substitution` and `historical 0.166.0 evidence retains its source-bound Rust 1.95.0 validation`. Assert both actual setup-action SHAs, absence of the unsupported `with.toolchain` input, all real rustup/cargo/rustfmt/preflight/diagnostic arguments and cache identities. Assert source-pin and compiler-version mismatches fail before Cargo. Keep every existing permission, jobs/profile, deadline, guard and command-scope assertion.
+- [ ] **D1.3 - observe RED:** Run `node --test codexs/release/workflow.test.cjs codexs/release/evidence.test.cjs` from the controller using existing Node. Expect named current-toolchain assertions to fail under the old 1.95.0 policy; retain actual output. Do not count import/syntax errors as the intended RED.
+- [ ] **D1.4 - minimal implementation:** Change the two setup-action pins to the verified 1.99.1 action, remove their unsupported `with.toolchain` keys while preserving declared component inputs, and update every corresponding active invocation/guard/log/cache value in the same workflow. In `nativeOutcome(files,ref,candidate)`, validate current 1.99.1 commands and retain legacy 1.95.0 only for the explicitly identified 0.166.0 upstream/accepted historical evidence path. Do not accept arbitrary channels/environment overrides, broaden NATIVE_REUSE or relax source/job/upload binding. Synthetic fixtures model both exact cases.
+- [ ] **D1.5 - GREEN/checkpoint:** Re-run the D1.3 command; expect all assertions pass. Run the actual resolver/fake-rustup cases for feature/full/config/build/formatter boundaries and compare old/new workflow objects: differences must be only the audited toolchain boundary. Commit the five mapped controller/test files with a scoped message; do not dispatch hosted compilation before the concrete native candidate exists.
+
+#### D2: Port the native feature and pin command/provider ownership
+
+**Interfaces:** Keep `ChatWidget::status_line_command_payload()`, current JSON schema/field meaning, the existing native supervisor and hidden offline smoke entrypoint. The existing formatter consumes the same schema. `selected_statusline_provider()` must return no active MCP provider while a command is configured; `configured_statusline_provider()` must retain its saved value. With no command, upstream provider selection/reading and built-in footer behavior remain intact.
+
+- [ ] **D2.1 - isolate/application audit:** Under approved task Git authority, fetch exactly `3d86e43b075adeba2193ec5c22ac92f55afd82e6` from official OpenAI, create the new detached checkout at the named path, and run `git apply --check` against the frozen patch. Expected result is a recorded per-file applicability/conflict report; the earlier 23 context-review files are leads, not an asserted Git result. Validate every reported path against the 62-file map before applying/adapting. Keep both existing branches/checkouts unchanged.
+- [ ] **D2.2 - regression preparation:** Carry the five existing command modules and all existing feature tests unchanged in meaning; adapt only the mapped compile/API/fixture seams needed by 0.172.0. Before changing provider ownership, add native integration tests `status_line_command_prevents_provider_reads_without_losing_saved_selection` and `status_line_command_disabled_preserves_official_provider_selection`. In a synthetic MCP-enabled fixture, first prove the saved provider is actually selected, then configure the command and require no provider read/overwrite while its saved id remains. Remove the command and require the original upstream selection again.
+- [ ] **D2.3 - hosted RED:** Commit/push only the scoped port/test scaffold on `automation/upstream/0.172.0-initial-port`; dispatch one concrete `feature` request using the published D1 controller and actual scaffold SHA. Require a compiled, discovered regression to fail at the intended ownership assertion before its fix. Compiler/API failures are diagnostics to resolve within scope, not this test's RED. If existing port behavior already satisfies the assertion, record that proof and do not manufacture a failing implementation.
+- [ ] **D2.4 - minimal repair:** Complete only approved compatibility repairs and ownership selection in `chatwidget/statusline_reader.rs` plus existing mapped glue/surface paths. A configured command owns its footer; do not run competing MCP polling or erase provider settings. Preserve missing-data behavior, tokens/cache/context, matched active-time speed baseline, compaction count, rate-limit resets, session reset/replay, trust gating, cwd/arguments and supervisor cleanup. Reuse upstream surface conversion for the existing single rendered line; multiline stays deferred.
+- [ ] **D2.5 - hosted GREEN/checkpoint:** Run the same targeted feature request on the actual repaired candidate; require all existing/new feature tests discovered with zero failures, compiler/resource stops or skips. Also preserve existing provider behavior tests in the later full suite. Never edit expected snapshot files. Commit the scoped compatibility result; keep the last accepted native revision and archive available.
+
+#### D3: Freeze an independently reproducible 0.172.0 overlay
+
+**Interfaces:** The existing `prepareCandidate(input,ports)`, `readWorkspacePackages(cargo,workspace,readFile)` and `refreshWorkspaceVersions(...)` own candidate/workspace provenance. Metadata retains schema, base_sha, accepted_sha, patch_sha256, paths, formatter_sha and required_suites; actual resulting SHAs are outputs, never guessed inputs.
+
+- [ ] **D3.1 - lock provenance:** Compare the port's Cargo.lock with the official 0.172.0 lock. Refresh only workspace entries through the existing helper if needed; require all external versions/checksums unchanged relative to that official lock, not relative to 0.166.0. Do not run local Cargo or perform a dependency update.
+- [ ] **D3.2 - audit/freeze:** Commit the final native candidate, compute its exact native diff against the new upstream and ensure it is confined to the approved set. Regenerate overlay.patch and its SHA256, set metadata base to the pinned 0.172.0 source and accepted_sha to the actual native commit, and record the sorted actual delta. Keep formatter identity and required feature/full/config/build suites. Do not force all 62 paths into metadata if a proven redundant delta disappears; document each disappearance against retained tests. An additional path needs approval.
+- [ ] **D3.3 - existing-owner proof:** Run `node --test codexs/upstream/upstream.test.cjs codexs/release/controller.test.cjs codexs/release/package.test.cjs codexs/release/evidence.test.cjs codexs/release/workflow.test.cjs`. Expect zero failures/skips/cancellations. In a separate isolated source checkout, apply the regenerated overlay against the same upstream using the existing preparation/provenance path and require a clean round trip, identical approved tree delta and preserved patch bytes. No new bypass/helper API or acceptance of unresolved three-way markers.
+- [ ] **D3.4 - final controller checkpoint:** Commit/push only overlay metadata/patch and any already-approved D1 fixes. Freeze the final immutable controller SHA before complete acceptance. Native source stays on its dedicated branch; controller source stays on its existing branch. No merge/main activation or signing action is authorized by this checkpoint.
+
+#### D4: Fresh exact-source acceptance and activation handoff
+
+**Interfaces:** Reuse `codexs-statusline.yml` and existing scope/request contracts. Every dispatch contains actual immutable candidate/controller/base/formatter identities; source_version is 0.172.0 and product_version is 1.0.0. Reuse 11B/11C public collectors and one-shot driver semantics with new proof names and actual output locators.
+
+- [ ] **D4.1 - complete local controller gate:** Recursively enumerate/sort all existing release/upstream/update `.test.cjs` files and pass the explicit list to `node --test`; require positive discovery across all 15 current suite files plus any approved additions and zero failures/cancellations/skips/todos. Run all three existing PowerShell suites and old installer checks through their current wrappers. Save full bounded output and verify the exact source hashes that will be published. No real native CLI or Rust is run locally.
+- [ ] **D4.2 - hosted native and formatter acceptance:** On the frozen controller, require fresh feature, full TUI, config, build/version and formatter/quick evidence for the actual 0.172.0 candidate. Use existing independent-job parallelism, one Cargo job per runner, serial full cases and unchanged caps. Read actual discovery totals; never reuse 0.166.0 native receipts for this candidate or assume its 6,004/403 totals. If failures need baseline separation, run existing baseline/config-baseline scopes at this exact official 0.172.0 SHA; do not hide them with ignores/snapshots or retry unchanged. Any new ignore identity needs explicit verified-baseline review before policy changes.
+- [ ] **D4.3 - bundle then archive:** After the actual receipts/binary/distribution are available, run the public six-reference preflight, one real bundle acceptance and then one exact-archive evidence run. Freeze the original six references for each archive. Require all currently discovered e2e cases, current smoke, zero failed/cancelled/skipped/todo tests and measured owned cleanup. Verify the final three canonical JSON files, exact draft contents, all eight suites, ten final locators, formatter/pre-evidence binding and matching archive bytes/SHA256. Do not continuously poll; the user watches completion.
+- [ ] **D4.4 - review/checkpoint:** Perform the existing whole-change review, resolve material findings with observed RED/GREEN and preserve the accepted older artifact. Recheck stable discovery before calling the candidate current. Report the accepted native/controller/archive identities, actual totals, deviations and remaining lifetimes. Update the Task 11 Steps 5-6 activation proposal with actual current-stable sources; obtain concrete main/key/publication setup approval there. Task 12 then owns real global enrollment, caller-directory/outside-access checks and a second no-prompt adoption/recovery exercise.
+
+**Plan self-review:** All spec requirements for this version-port slice map to D1-D4; publication, trust setup and real global installation intentionally remain their existing later gates. The seven controller/62 native paths are exact proposed scope, not approval by inference. New behavior has two explicit ownership tests; toolchain tests assert both positive/negative source binding, action install and actual commands rather than only YAML text. Existing suite/ignore/snapshot/resource guards remain mandatory. No new runtime dependency, daemon, adapter, alternate footer mode or metrics schema was added. Inline execution remains selected. Review this plan and File Map before implementation.
