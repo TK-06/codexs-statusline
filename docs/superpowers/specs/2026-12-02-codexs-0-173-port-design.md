@@ -1,7 +1,7 @@
 # Codexs 0.173.0 compatibility port design
 
 Date: 2026-12-02
-Status: Fresh builder check completed; awaiting user design approval. The user selected route 1; 0.173.0 implementation has not started.
+Status: Approved by the user's request to continue inline implementation with executing-plans. The execution checklist is Task 11E in the master plan.
 
 ## Intent and approach
 
@@ -172,4 +172,4 @@ The builder chooses private helper names and ordinary implementation details wit
 
 Fresh Rust/Windows CLI and release-engineering builder check completed on 2026-12-02: nothing important left. This checked planning ambiguities; native 0.173.0 compile/runtime verification remains an implementation gate.
 
-After the user approves this written design, invoke superpowers:writing-plans to prepare the detailed task sequence in the master plan. Do not create the 0.173.0 candidate, edit its source or start its CI before that planning step is complete.
+The user approved this written design and requested inline implementation. Writing-plans produced the Task 11E execution checklist in the master plan before candidate preparation; executing-plans preserves that inline method and the scope and verification gates above.

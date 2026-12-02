@@ -2468,3 +2468,90 @@ The actual existing prepareCandidate/verifyCandidate owners then regenerated f98
 Read-only 0.173.0 inspection resolved rust-v0.173.0 annotated tag object 1920a2494b8717bb64337a9b49a3fac4af586109 to source fcff6f6317b59220fa4a928b10c8f75cc706960d. Its manifest is 0.173.0 and toolchain remains 1.99.1. The complete Git diff has 752 changed upstream paths, including 88 TUI paths and 13 intersecting overlay paths. A cached per-file dry run applied 66 of 67 paths; only Cargo.lock conflicts textually. The existing preparation owner already excludes that lock and refreshes workspace entries; its read-only helper proof recognized 178 target workspace packages and preserved all 1,324 external blocks, idempotently. Official npm main/platform identities and integrity checks passed; 0.173.0 was still latest at readiness inspection.
 
 The new design is docs/superpowers/specs/2026-12-02-codexs-0-173-port-design.md. It proposes the existing automated candidate path, the 67 actual native overlay paths and two controller descriptor files; the retired unused rate_limits.rs path is not new editing authority. A fresh independent builder review reported nothing important left. The written design awaits user approval; next invoke writing-plans and extend this master checklist. No 0.173.0 candidate, source adaptation, native CI, installation, activation, signing-key or PATH/configuration change has been made. Scope expansion and fresh stable/source/package checks remain required where applicable.
+
+## Task 11E: Execute the approved 0.173.0 compatibility port
+
+> For agentic workers: use superpowers:executing-plans inline. The user approved the written design and requested implementation; preserve that method. No per-task implementer/reviewer agents. One fresh whole-change reviewer follows complete acceptance.
+
+**Goal:** Prepare and accept the existing footer/editor on immutable official Codex 0.173.0, preserving the verified 0.172.0 checkpoint.
+
+**Architecture:** Reuse selectUpstream, prepareCandidate, readWorkspacePackages, refreshWorkspaceVersions and verifyCandidate. Freeze the actual resulting native diff and final controller before hosted acceptance; reuse the existing public evidence/bundle/archive boundaries.
+
+**Spec:** docs/superpowers/specs/2026-12-02-codexs-0-173-port-design.md, approved by the user's implementation request. The original automatic-updates design remains authority for publisher, client and activation boundaries.
+
+**Global Constraints:** All existing constraints above apply. Target rust-v0.173.0 -> fcff6f6317b59220fa4a928b10c8f75cc706960d; Rust 1.99.1; source 0.173.0; product 1.0.0; formatter 14f08198418da204a1bedf846f725c41df8ab4ef / 2.2.32. Checkpoint controller f2c19807186b56e812f2bc27d0dbce2d1ad1355c, native e1c49e6745915540d5ea369e79eb1e9d4ada999d. Preserve hosted-only Rust, one Cargo job, release/locked, LTO off/debug zero/TUI opt1, serial full cases, INSTA_UPDATE=no, 240-minute full/baseline and existing other caps/guards. Normal-user Node/PowerShell verification changes no execution policy. Preserve all older evidence and unrelated user changes.
+
+**Exact File Map:** The 67 native paths in the approved design's Proposed exact File Map and checkpoint overlay.json.paths are the complete native adaptation authority; both lists must agree before preparation. Controller edits are only codexs/upstream/overlay.json and codexs/upstream/overlay.patch. All other production/workflow/evidence/install/formatter files are read-only. Documentation is the approved new design and this master plan. Use only task11-port173-* support records in this plan's existing ignored workspace. An unanticipated path needs concrete approval before editing.
+
+**Review Focus:**
+1. Byte-clean patch application must not hide changed daemon/cloud/composer semantics; preserve official 0.173 behavior and every carried feature assertion through complete hosted tests.
+2. New workspace membership must retain the official 0.173 external dependency graph; the existing lock helper, source-bearing block comparison and idempotence guard own this.
+3. Command/provider ownership, retained-side width/navigation, warnings, matched token/time baselines and cleanup must survive the port; carry the existing named regressions and full suite.
+4. Preparation controller, final controller, candidate, formatter and upstream identities must remain distinct and source-bound; public provenance and collectors reject substitutions and old receipts.
+5. A new stable release or expiring artifact must stop stale promotion without losing the verified checkpoint or mixing archive bytes; revalidate before each acceptance transition.
+
+### Task 11E1: Revalidate inputs and prepare the candidate through existing owners
+
+**Files:** Read checkpoint descriptor/patch, upstream owner and approved spec; create only private task11-port173 preparation/verification records and the owned isolated candidate workspace. No native hand edits are planned.
+
+**Interfaces:** Consume selectUpstream(releases, npmMain, npmHelper), prepareCandidate({upstream,overlay:{...descriptor,revision,patch_bytes},workspace}, ports), and verifyCandidate({candidateSha,upstreamSha,controllerSha,overlay}, commit). Produce actual candidate_sha, workspace, tree, parent/message/path proof and selected upstream/package identities. revision is checkpoint controller f2c1980718, not the new candidate SHA.
+
+- [ ] **E1.1 - identity and baseline:** Recheck official latest/tag/package metadata through existing selector; source/tag/manifest/toolchain must match the pinned design. Verify controller/native/docs heads, clean task sources, linked controller isolation, both unrelated user-document hashes and checkpoint patch SHA256. Run the skill workspace resolver and task-start, then read this task brief. Expected: latest 0.173.0, exact source fcff, Rust 1.99.1, checkpoint untouched; no local Rust/install. A different latest target stops for the design's target decision.
+- [ ] **E1.2 - prepare:** Run the actual prepareCandidate with real scoped Git/read-only GitHub ports in an owned codexs-candidate-* workspace. Expected: normal automation/upstream/0.173.0-f2c19807186b branch; non-lock three-way application succeeds; only declared workspace versions refresh. Do not invent an alternate port algorithm or bypass a conflict.
+- [ ] **E1.3 - verification:** Run node <workspace>/task11-port173-verify-preparation.cjs against the actual result. Expected: correct direct upstream parent/provenance, safe approved delta paths, no snapshot delta, manifest/toolchain/package identities, all external lock blocks byte-identical to official 0.173, idempotent refresh, intact feature files and preserved checkpoint. Existing preparation and carried regressions test existing behavior; do not manufacture RED. Any genuine new behavior repair first requires observed semantic RED.
+- [ ] **E1.4 - checkpoint:** Use task-done with that verification command; record exact source/workspace/branch/tree and costs of any ruling. Expected: positive actual-owner proof and no claimed native GREEN before hosted tests.
+
+### Task 11E2: Freeze and verify the final native/controller sources
+
+**Files:** Generated native candidate within the 67-path map; modify only controller overlay.json/overlay.patch. Private verification scripts remain task11-port173-prefixed.
+
+**Interfaces:** Consume E1 actual candidate/provenance. Produce accepted native SHA, exact regenerated patch/hash/paths and immutable final controller SHA. Preserve descriptor schema, formatter pin and required feature/full/config/build suites.
+
+- [ ] **E2.1 - freeze descriptor:** Generate the complete diff from official fcff to the actual candidate, validate every path against the approved map, and write metadata/patch. Expected: exact raw SHA256, no snapshot/personal fixture delta, strict alternate-index round trip and intended tree; actual count is measured rather than forced.
+- [ ] **E2.2 - owner verification:** Run node --test --test-reporter=tap codexs/upstream/upstream.test.cjs codexs/release/controller.test.cjs codexs/release/package.test.cjs codexs/release/evidence.test.cjs codexs/release/workflow.test.cjs in normal-user context, capturing full output. Expected: positive discovery and zero failed/cancelled/skipped/todo tests. Diagnose failures; do not weaken assertions.
+- [ ] **E2.3 - complete controller gate:** Recursively enumerate/sort every existing release/upstream/update .test.cjs file and run the explicit list through the existing check-tests owner. Run the three existing PowerShell suites and old installer wrapper. Expected: all current files represented, positive discovery, zero failures/cancellations/skips/todos, original deadlines and owned cleanup. Save exact current source hashes with the real output.
+- [ ] **E2.4 - commit/provenance/publication:** Publish the native candidate only to its dedicated automation branch. Commit only the two controller descriptor files, freeze its actual SHA, and prove regeneration using that committed descriptor through prepareCandidate/verifyCandidate in a separate owned checkout. Expected: identical source tree/delta/raw patch bytes, unchanged external dependencies, clean task sources and no remote writes from the proof. Push the final controller to the existing automation/update-controller-initial branch; verify both remote SHAs.
+- [ ] **E2.5 - completion:** Run task-done with node <workspace>/task11-port173-verify-freeze.cjs. It must validate E2's actual successful full-gate output, exact final-source hashes and committed regeneration evidence; it must fail if any are missing or changed. Expected: full checkpoint proof, without unnecessarily rerunning an unchanged suite. Do not claim hosted acceptance yet.
+
+### Task 11E3: Start exact-source hosted acceptance
+
+**Files:** Read existing workflow/tests; private task11-port173 request/rehearsal/dispatch receipts only. No workflow edits are authorized.
+
+**Interfaces:** Consume E2 final candidate/controller/base and pinned formatter. Use existing workflow inputs scope,candidate_sha,baseline_sha,validation_id plus formatter_sha,formatter_version,source_version,product_version for formatter acceptance. Produce actual run IDs/URLs and initial job identities.
+
+- [ ] **E3.1 - request rehearsal:** Execute the real Resolve execution scopes and Select validated scope bodies locally for feature, cleanup and formatter requests using actual immutable SHAs and unique safe labels. Expected: feature selects feature; cleanup selects full/config/build; formatter selects formatter; all native/format checkouts use the correct candidate and source_version=0.173.0. Retain every profile/cap/privacy/source guard.
+- [ ] **E3.2 - one-shot dispatch:** Publish three concrete requests on the unchanged final controller: one feature, one cleanup and one formatter. A private create-only receipt precedes each POST. On interruption, inspect that specific receipt and authoritative GitHub runs before retrying. Expected: one run per intended request, exact ref/SHA/inputs, no duplicates or implicit workflow-token triggering.
+- [ ] **E3.3 - admission:** Verify actual run metadata, resolver outcomes and hosted request inputs once; save returned URLs. Use task-done with node <workspace>/task11-port173-verify-dispatch.cjs. Expected: all three requests admitted for exact final identities; hosted results remain pending. User watches completion; do not continuously poll.
+
+### Task 11E4: Collect completed source-bound acceptance
+
+**Files:** Read existing evidence/controller owners and completed hosted outputs; private task11-port173 references and pre-bundle request.
+
+**Interfaces:** consume E3 run locators. Build actual reference objects {scope,repository,run,attempt,job,artifact,controller_sha,validation_id}; build also has binary_artifact. Call createGithubClient({token,controllerSha}) and collectPreBundleEvidence({candidate,formatter,runs},github), with candidate {sha,upstream_sha,version} and formatter {sha,version}. Credentials stay in memory.
+
+- [ ] **E4.1 - results:** Read all complete feature/full/config/build/quick/formatter results and verify artifact digests, source identity and real discovery. Expected: zero failures/guard stops/cancellations, all carried regressions present, no filtered full/config cases or unreviewed ignored identities. Diagnose compiled failures from evidence; new source repairs follow TDD and require fresh final-source evidence.
+- [ ] **E4.2 - collector:** Run the actual public pre-bundle collector with all six verified references; require at least three hours artifact headroom and correct distribution/binary IDs. Expected: exact 0.173/final-controller/formatter identities and every required pre-bundle suite. No 0.172 evidence reuse or trust exception.
+- [ ] **E4.3 - completion:** Run task-done with node <workspace>/task11-port173-verify-prebundle.cjs against that actual successful collector output and frozen references. Expected: validated bundle request; no complete-release claim.
+
+### Task 11E5: Validate the extracted bundle and exact archive
+
+**Files:** Existing workflow/package/evidence owners read-only; private task11-port173 bundle/archive records. No production publication or installation.
+
+**Interfaces:** consume E4 {runs,formatter_artifact}; bundle scope evidence_request uses that exact object. Final evidence scope adds the actual completed bundle reference and bundle_artifact without changing the original six references.
+
+- [ ] **E5.1 - bundle:** Recheck retention and exact inputs, dispatch one existing bundle request, then inspect its completed result. Expected: actual extracted Windows/native/helpers/formatter/update/recovery/privacy/resource smoke all pass; positive discovered e2e cases and owned cleanup; archive bytes and identity match.
+- [ ] **E5.2 - archive evidence:** Recheck retention, dispatch one existing evidence request using the accepted bundle and frozen references, then run the public final collector. Expected: matching canonical acceptance/pre-bundle/release JSON, all eight suites and final locators, exact archive size/SHA256 and no reference substitution.
+- [ ] **E5.3 - completion:** Run task-done with node <workspace>/task11-port173-verify-archive.cjs against the actual final collection and archive. Expected: accepted unsigned draft evidence, not a signed/stable production release.
+
+### Task 11E6: Whole-change review and activation handoff
+
+**Files:** Existing review owners read-only unless an approved-scope important finding needs a TDD repair; this master plan for results.
+
+**Interfaces:** consume final native/controller/formatter/archive identities and all actual evidence. Review controller range from f2c1980718 to final controller, native fork delta against official fcff, and the 13 intersecting upstream changes separately.
+
+- [ ] **E6.1 - fresh review:** Build the skill review package and dispatch one fresh-context whole-change reviewer on the most capable available model, with approved specs, plan, ledger rulings, native/controller ranges and this section's five Review Focus conditions. Expected: explicit review of all five conditions and actual final-source evidence.
+- [ ] **E6.2 - one fix pass:** Re-grade findings by user impact. Fix Critical/Important within scope in one RED->GREEN pass and rerun affected complete suites/evidence; ledger Minor deferrals and every ruling/cost. Expected: no unresolved material defect or unexplained declined judgment. An extra path still needs approval.
+- [ ] **E6.3 - stable/checkpoint:** Recheck current stable and exact package/source identities; preserve older evidence and installations. Expected: truthful current/superseded status and concrete Task11 Steps5-6 activation proposal. No main merge, secret/signing setup, release publication, enablement, PATH/configuration or enrollment without its separate authorization.
+- [ ] **E6.4 - final report:** Record actual totals, failures/deviations/rulings/deferred minors and identities; do not delete this plan's evidence workspace. Expected: acceptance status matches every required gate and remaining activation/enrollment work is explicit.
+
+**Plan self-review:** This checklist covers every approved design section through E1-E6, uses the existing interfaces and explicit verification commands, preserves the 67-native/two-controller scope and user STOPs, and retains inline execution. Existing passing code is ported through its tested owner; genuine changed behavior still requires RED before repair. Local gate proofs bind the actual file bytes and hosted receipts bind final immutable commits. No new bypass, workflow scope, metric schema, dependency or speculative product API is introduced.
