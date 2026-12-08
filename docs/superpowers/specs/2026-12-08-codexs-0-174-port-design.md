@@ -1,7 +1,7 @@
 # Codexs 0.174.0 port and activation-readiness design
 
 Date: 2026-12-08
-Status: Proposed. The user selected planning this target, preserving 0.173.0 as the fallback. Implementation and the deadline increase below require review of this written proposal. Production activation remains a separate gate.
+Status: Approved for inline implementation on 2026-12-08 by the user after reviewing the written proposal, including the300/330-minute overall budget adjustment. Preserve0.173.0 as the fallback. Production activation remains a separate gate.
 
 ## Outcome and boundaries
 
@@ -223,4 +223,4 @@ Task11F in the master implements integration, budget RED/GREEN, bounded manual p
 
 Completion here yields a verified unsigned current candidate and concrete activation proposal. It does not enable automatic updates. Separately approve Task11 Steps5-6: exact main publication, production Ed25519 key creation/provisioning and public fingerprint, CODEXS_RELEASE_SIGNING_KEY/CODEXS_RELEASE_PUBLIC_KEY, first signed manual-initial release and user observations, then recurring CODEXS_UPDATES_ENABLED/CODEXS_RELEASES_ENABLED flags. Task12 remains global enrollment/PATH/config review, real caller-directory/editor/footer observations and second unattended signed adoption. No production key is generated just to fill a planning screen.
 
-The builder chooses ordinary code details within these contracts; unresolved conflicts, changed official target, moved main, unavailable evidence, new owners outside the map or unexplained missing assertions stop the affected action for review. This proposal is ready for user review; no174 candidate, implementation, CI, main write, key, publication, installation or PATH/profile/config change has started.
+The builder chooses ordinary code details within these contracts; unresolved conflicts, changed official target, moved main, unavailable evidence, new owners outside the map or unexplained missing assertions stop the affected action for review. The user approved this design and requested immediate inline execution. Initial admission revalidated the exact174 source/packages and main. Implementation now follows Task11F; no production main write, key, publication, installation or PATH/profile/config change is authorized by this slice.
