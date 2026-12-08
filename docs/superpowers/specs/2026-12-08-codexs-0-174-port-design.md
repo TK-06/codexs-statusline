@@ -143,7 +143,7 @@ codexs/upstream/upstream.test.cjs
 AGENTS.md
 ```
 
-Native adaptation authority is exactly the existing67 paths below, in the isolated174 native checkout. They must equal the frozen173 descriptor's paths before execution; final descriptor paths are the actual resulting diff subset, not an instruction to manufacture67 changes.
+Native adaptation authority is the original67 paths plus the explicitly approved test file codex-rs/tui/src/app/tests/key_chords.rs, for68 paths below. The original67 matched the frozen173 descriptor at initial execution. On2026-12-09 the user approved adding only key_chords.rs to address the hosted sidebar-test stack overflow with the existing boxed_future helper. Final descriptor paths are the actual diff subset; this expansion does not authorize production, snapshot, resource or deadline changes.
 
 ```text
 codex-rs/Cargo.lock
@@ -168,6 +168,7 @@ codex-rs/tui/src/app/test_support.rs
 codex-rs/tui/src/app/tests.rs
 codex-rs/tui/src/app/tests/active_reconnect_tests.rs
 codex-rs/tui/src/app/tests/background_exit_tests.rs
+codex-rs/tui/src/app/tests/key_chords.rs
 codex-rs/tui/src/app/tests/safety_buffering.rs
 codex-rs/tui/src/app/tests/session_lifecycle_requests.rs
 codex-rs/tui/src/app/tests/startup_defaults_tests.rs
