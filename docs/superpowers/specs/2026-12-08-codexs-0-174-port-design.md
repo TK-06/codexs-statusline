@@ -143,7 +143,9 @@ codexs/upstream/upstream.test.cjs
 AGENTS.md
 ```
 
-Native adaptation authority is the original67 paths plus the explicitly approved test file codex-rs/tui/src/app/tests/key_chords.rs, for68 paths below. The original67 matched the frozen173 descriptor at initial execution. On2026-12-09 the user approved adding only key_chords.rs to address the hosted sidebar-test stack overflow with the existing boxed_future helper. Final descriptor paths are the actual diff subset; this expansion does not authorize production, snapshot, resource or deadline changes.
+Native adaptation authority is the original67 paths, the approved key_chords.rs test and the approved status_view.rs/status_command_tests.rs owners, for70 paths below. The original67 matched the frozen173 descriptor at initial execution. On2026-12-09 the user approved adding only key_chords.rs to address the hosted sidebar-test stack overflow with the existing boxed_future helper. Final descriptor paths are the actual diff subset; this expansion does not authorize production, snapshot, resource or deadline changes.
+
+On2026-12-09 the user additionally approved codexs/update/launch.test.cjs for bounded transient-EBUSY polling regressions/fix, and codex-rs/tui/src/chatwidget/status_view.rs plus chatwidget/tests/status_command_tests.rs for consistent report-supplied version rendering and fixture normalization. The existing mapped status/card.rs exposes its stored version. Expected snapshots, production version values and all CI/resource deadlines remain unchanged.
 
 ```text
 codex-rs/Cargo.lock
@@ -192,6 +194,7 @@ codex-rs/tui/src/chatwidget/status_controls.rs
 codex-rs/tui/src/chatwidget/status_line_command_glue.rs
 codex-rs/tui/src/chatwidget/status_line_command_integration_tests.rs
 codex-rs/tui/src/chatwidget/status_surfaces.rs
+codex-rs/tui/src/chatwidget/status_view.rs
 codex-rs/tui/src/chatwidget/statusline_reader.rs
 codex-rs/tui/src/chatwidget/tests/app_server.rs
 codex-rs/tui/src/chatwidget/tests/helpers.rs
@@ -200,6 +203,7 @@ codex-rs/tui/src/chatwidget/tests/plan_mode.rs
 codex-rs/tui/src/chatwidget/tests/popups_and_settings.rs
 codex-rs/tui/src/chatwidget/tests/slash_commands.rs
 codex-rs/tui/src/chatwidget/tests/status_and_layout.rs
+codex-rs/tui/src/chatwidget/tests/status_command_tests.rs
 codex-rs/tui/src/custom_terminal.rs
 codex-rs/tui/src/history_cell/notices.rs
 codex-rs/tui/src/history_cell/session.rs
@@ -225,3 +229,5 @@ Task11F in the master implements integration, budget RED/GREEN, bounded manual p
 Completion here yields a verified unsigned current candidate and concrete activation proposal. It does not enable automatic updates. Separately approve Task11 Steps5-6: exact main publication, production Ed25519 key creation/provisioning and public fingerprint, CODEXS_RELEASE_SIGNING_KEY/CODEXS_RELEASE_PUBLIC_KEY, first signed manual-initial release and user observations, then recurring CODEXS_UPDATES_ENABLED/CODEXS_RELEASES_ENABLED flags. Task12 remains global enrollment/PATH/config review, real caller-directory/editor/footer observations and second unattended signed adoption. No production key is generated just to fill a planning screen.
 
 The builder chooses ordinary code details within these contracts; unresolved conflicts, changed official target, moved main, unavailable evidence, new owners outside the map or unexplained missing assertions stop the affected action for review. The user approved this design and requested immediate inline execution. Initial admission revalidated the exact174 source/packages and main. Implementation now follows Task11F; no production main write, key, publication, installation or PATH/profile/config change is authorized by this slice.
+
+Approved target decision2026-12-09: official stable advanced to0.175.0 while repair3 was being verified. The user chose to finish0.174.0 as a historical checkpoint, then plan0.175.0. Permit only the private checkpoint guard to verify frozen0.174.0 tag/source/npm pins while explicitly recording live0.175.0; fail closed for a later stable, retag, changed packages, missing release or read failure. This covers scoped source/bundle/evidence validation and necessary candidate preparation/automation-ref pushes only. Product latest-version selection, release publication, main activation and all existing test gates/limits remain unchanged. New receipts must identify historical-checkpoint mode and the user decision; never describe174 as current stable.
