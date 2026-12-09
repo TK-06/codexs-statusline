@@ -143,7 +143,7 @@ codexs/upstream/upstream.test.cjs
 AGENTS.md
 ```
 
-Native adaptation authority is the original67 paths, the approved key_chords.rs test and the approved status_view.rs/status_command_tests.rs owners, for70 paths below. The original67 matched the frozen173 descriptor at initial execution. On2026-12-09 the user approved adding only key_chords.rs to address the hosted sidebar-test stack overflow with the existing boxed_future helper. Final descriptor paths are the actual diff subset; this expansion does not authorize production, snapshot, resource or deadline changes.
+Native adaptation authority is the original67 paths, the approved key_chords.rs test and the approved status_view.rs/status_command_tests.rs owners, for71 paths below. The original67 matched the frozen173 descriptor at initial execution. On2026-12-09 the user approved adding only key_chords.rs to address the hosted sidebar-test stack overflow with the existing boxed_future helper. Final descriptor paths are the actual diff subset; this expansion does not authorize production, snapshot, resource or deadline changes.
 
 On2026-12-09 the user additionally approved codexs/update/launch.test.cjs for bounded transient-EBUSY polling regressions/fix, and codex-rs/tui/src/chatwidget/status_view.rs plus chatwidget/tests/status_command_tests.rs for consistent report-supplied version rendering and fixture normalization. The existing mapped status/card.rs exposes its stored version. Expected snapshots, production version values and all CI/resource deadlines remain unchanged.
 
@@ -210,6 +210,7 @@ codex-rs/tui/src/history_cell/session.rs
 codex-rs/tui/src/history_cell/tests.rs
 codex-rs/tui/src/lib.rs
 codex-rs/tui/src/local_settings.rs
+codex-rs/tui/src/pets/image_protocol.rs
 codex-rs/tui/src/startup_draft_layout_tests.rs
 codex-rs/tui/src/startup_draft_tests.rs
 codex-rs/tui/src/status/card.rs
@@ -231,3 +232,5 @@ Completion here yields a verified unsigned current candidate and concrete activa
 The builder chooses ordinary code details within these contracts; unresolved conflicts, changed official target, moved main, unavailable evidence, new owners outside the map or unexplained missing assertions stop the affected action for review. The user approved this design and requested immediate inline execution. Initial admission revalidated the exact174 source/packages and main. Implementation now follows Task11F; no production main write, key, publication, installation or PATH/profile/config change is authorized by this slice.
 
 Approved target decision2026-12-09: official stable advanced to0.175.0 while repair3 was being verified. The user chose to finish0.174.0 as a historical checkpoint, then plan0.175.0. Permit only the private checkpoint guard to verify frozen0.174.0 tag/source/npm pins while explicitly recording live0.175.0; fail closed for a later stable, retag, changed packages, missing release or read failure. This covers scoped source/bundle/evidence validation and necessary candidate preparation/automation-ref pushes only. Product latest-version selection, release publication, main activation and all existing test gates/limits remain unchanged. New receipts must identify historical-checkpoint mode and the user decision; never describe174 as current stable.
+
+Approved repair4 (2026-12-10): the user approved the short child-output design and immediate inline execution. Add only codex-rs/tui/src/pets/image_protocol.rs (71native paths total) to capture the two tmux child test outputs, retaining their exit checks and failure diagnostics. Preserve the strict collector, assertions, snapshots and all limits; use authenticated artifact16313031292/filtered-summary rejection as the approved existing RED. The user selected hosted validation only and option2 planning if this approach fails.

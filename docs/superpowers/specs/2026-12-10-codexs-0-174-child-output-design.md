@@ -1,7 +1,7 @@
 # Codexs 0.174.0 child-test output capture design
 
 Date: 2026-12-10
-Status: Proposed; option 1 selected by the user. Awaiting approval of this written design before implementation.
+Status: Approved 2026-12-10. The user selected option 1, approved this written design and requested immediate implementation; option 2 remains the fallback.
 
 ## Intent and observed failure
 
