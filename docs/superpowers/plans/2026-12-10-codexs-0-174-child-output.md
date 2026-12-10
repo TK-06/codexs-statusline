@@ -58,6 +58,6 @@
 
 **Interfaces:** Consume the new source artifacts through unchanged collectPreBundleEvidence(); successful source evidence permits the existing bundle/archive steps.
 
-- [ ] Step 1: After the user reports CI completion, verify all new exact-source jobs and the tmux test pass, no filtered child summaries leak, and primary/wrapper counts agree. With unchanged discovery expect 6591 passed and seven approved ignores; validate actual discovery rather than force a count.
-- [ ] Step 2: Run the unchanged public collector on original authenticated new artifacts. Expected: seven required prebundle suites and CLI build accepted; do not edit or relabel old evidence.
+- [x] Step 1: After the user reports CI completion, verify all new exact-source jobs and the tmux test pass, no filtered child summaries leak, and primary/wrapper counts agree. With unchanged discovery expect 6591 passed and seven approved ignores; validate actual discovery rather than force a count.
+- [x] Step 2: Run the unchanged public collector on original authenticated new artifacts. Expected: seven required prebundle suites and CLI build accepted; do not edit or relabel old evidence.
 - [ ] Step 3: On success resume master F5.3 bundle, F5.4 archive and F6 final review. If this output fix still fails the evidence contract, preserve diagnostics and move to the user's selected option 2 design; independently diagnose unrelated failures. Never weaken a gate silently.
