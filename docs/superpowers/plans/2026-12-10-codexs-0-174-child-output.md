@@ -60,4 +60,6 @@
 
 - [x] Step 1: After the user reports CI completion, verify all new exact-source jobs and the tmux test pass, no filtered child summaries leak, and primary/wrapper counts agree. With unchanged discovery expect 6591 passed and seven approved ignores; validate actual discovery rather than force a count.
 - [x] Step 2: Run the unchanged public collector on original authenticated new artifacts. Expected: seven required prebundle suites and CLI build accepted; do not edit or relabel old evidence.
-- [ ] Step 3: On success resume master F5.3 bundle, F5.4 archive and F6 final review. If this output fix still fails the evidence contract, preserve diagnostics and move to the user's selected option 2 design; independently diagnose unrelated failures. Never weaken a gate silently.
+- [x] Step 3: On success resume master F5.3 bundle, F5.4 archive and F6 final review. If this output fix still fails the evidence contract, preserve diagnostics and move to the user's selected option 2 design; independently diagnose unrelated failures. Never weaken a gate silently.
+
+Completed 2026-12-11: master F5.3 bundle, F5.4 actual archive and F6 final review/handoff passed on C4/N4. Strict evidence validation accepted the captured child output; no fallback design or gate relaxation was needed. See the master's final completion note for exact source/archive/evidence identities and remaining activation gates.
