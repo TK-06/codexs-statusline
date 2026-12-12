@@ -86,6 +86,7 @@ export function buildMainMenuItems(
     installation?: InstallationMetadata,
     codex = false
 ): MainMenuEntry[] {
+    const projectName = codex ? 'codexs-statusline' : 'ccstatusline';
     const menuItems: MainMenuEntry[] = [
         {
             label: '📝 Edit Lines',
@@ -154,9 +155,9 @@ export function buildMainMenuItems(
             },
             '-',
             {
-                label: '⭐ Like ccstatusline? Star us on GitHub',
+                label: `⭐ Like ${projectName}? Star us on GitHub`,
                 value: 'starGithub',
-                description: 'Open the ccstatusline GitHub repository in your browser so you can star the project'
+                description: `Open the ${projectName} GitHub repository in your browser so you can star the project`
             }
         );
     } else {
@@ -169,9 +170,9 @@ export function buildMainMenuItems(
             },
             '-',
             {
-                label: '⭐ Like ccstatusline? Star us on GitHub',
+                label: `⭐ Like ${projectName}? Star us on GitHub`,
                 value: 'starGithub',
-                description: 'Open the ccstatusline GitHub repository in your browser so you can star the project'
+                description: `Open the ${projectName} GitHub repository in your browser so you can star the project`
             }
         );
     }

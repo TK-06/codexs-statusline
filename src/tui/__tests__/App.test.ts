@@ -16,6 +16,7 @@ import {
 } from '../../types/Settings';
 import * as claudeSettings from '../../utils/claude-settings';
 import * as globalPackageManager from '../../utils/global-package-manager';
+import * as openUrl from '../../utils/open-url';
 import { getPackageVersion } from '../../utils/terminal';
 import * as updateChecker from '../../utils/update-checker';
 import {
@@ -95,6 +96,59 @@ describe('Codex editor isolation', () => {
             expect(rendered.getFrame()).not.toContain('codexs-statusline');
             expect(rendered.getOutput()).not.toContain('\x1b]0;');
         } finally { rendered.cleanup(); }
+    });
+
+    it.each([
+        { codex: true, project: 'codexs-statusline', url: 'https://github.com/TK-06/codexs-statusline' },
+        { codex: false, project: 'ccstatusline', url: 'https://github.com/sirmalloc/ccstatusline' }
+    ])('opens the $project repository only after confirmation', async ({ codex, project, url }) => {
+        const open = vi.spyOn(openUrl, 'openExternalUrl').mockReturnValue({ success: true });
+        const rendered = renderApp(codex);
+        try {
+            await waitFor(() => { expect(rendered.getFrame()).toContain('Main Menu'); });
+            await pressKey(rendered, KEYS.up, `Like ${project}?`);
+            await pressKey(rendered, KEYS.enter, `Open the ${project} GitHub repository`);
+            expect(rendered.getFrame()).toContain(url);
+            expect(open).not.toHaveBeenCalled();
+            await pressKey(rendered, KEYS.enter, 'Opened GitHub repository');
+            expect(open).toHaveBeenCalledTimes(1);
+            expect(open).toHaveBeenCalledWith(url);
+        } finally { rendered.cleanup(); }
+    });
+
+    it.each([true, false])('cancels the repository action without opening a browser (codex=%s)', async (codex) => {
+        const open = vi.spyOn(openUrl, 'openExternalUrl').mockReturnValue({ success: true });
+        const rendered = renderApp(codex);
+        try {
+            await waitFor(() => { expect(rendered.getFrame()).toContain('Main Menu'); });
+            await pressKey(rendered, KEYS.up, 'Star us on GitHub');
+            await pressKey(rendered, KEYS.enter, 'GitHub repository in your browser?');
+            await pressKey(rendered, KEYS.escape, 'Main Menu');
+            expect(open).not.toHaveBeenCalled();
+        } finally { rendered.cleanup(); }
+    });
+
+    it('shows the Codex fork URL when the browser cannot open', async () => {
+        const url = 'https://github.com/TK-06/codexs-statusline';
+        const open = vi.spyOn(openUrl, 'openExternalUrl').mockReturnValue({ success: false });
+        const rendered = renderApp(true);
+        try {
+            await waitFor(() => { expect(rendered.getFrame()).toContain('Main Menu'); });
+            await pressKey(rendered, KEYS.up, 'Star us on GitHub');
+            await pressKey(rendered, KEYS.enter, 'GitHub repository in your browser?');
+            await pressKey(rendered, KEYS.enter, `Could not open browser. Visit: ${url}`);
+            expect(open).toHaveBeenCalledTimes(1);
+            expect(open).toHaveBeenCalledWith(url);
+        } finally { rendered.cleanup(); }
+    });
+
+    it.each([false, true])('uses the Codex project identity with unsaved changes=%s', (hasChanges) => {
+        const item = buildMainMenuItems(false, hasChanges, undefined, true)
+            .find(entry => entry !== '-' && entry.value === 'starGithub');
+        expect(item).toEqual(expect.objectContaining({
+            label: '⭐ Like codexs-statusline? Star us on GitHub',
+            description: 'Open the codexs-statusline GitHub repository in your browser so you can star the project'
+        }));
     });
 
     it('sets the interactive Codex tab title once across editor updates', async () => {

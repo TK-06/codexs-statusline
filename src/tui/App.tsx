@@ -111,6 +111,7 @@ import {
 } from './components/List';
 
 const GITHUB_REPO_URL = 'https://github.com/sirmalloc/ccstatusline';
+const CODEXS_GITHUB_REPO_URL = 'https://github.com/TK-06/codexs-statusline';
 
 interface FlashMessage {
     text: string;
@@ -143,6 +144,7 @@ export interface ConfirmDialogState {
     message: string;
     action: () => Promise<void>;
     cancelScreen?: Exclude<AppScreen, 'confirm'>;
+    operation?: 'openRepository';
 }
 
 interface FlowNoticeState {
@@ -914,8 +916,8 @@ export const App: React.FC<AppProps> = ({ codex = false }) => {
     // Install, uninstall and update run a package manager and write settings files.
     // Run one at a time and hold its screen until it settles, so a second Enter
     // can't start it again and ESC can't leave it finishing behind another screen.
-    const runActionOnce = (action: () => Promise<void>) => {
-        if (codex || actionInFlightRef.current) {
+    const runActionOnce = (action: () => Promise<void>, allowInCodex = false) => {
+        if ((codex && !allowInCodex) || actionInFlightRef.current) {
             return;
         }
 
@@ -1092,11 +1094,14 @@ export const App: React.FC<AppProps> = ({ codex = false }) => {
             case 'importConfig':
                 setScreen('importConfig');
                 break;
-            case 'starGithub':
+            case 'starGithub': {
+                const projectName = codex ? 'codexs-statusline' : 'ccstatusline';
+                const repositoryUrl = codex ? CODEXS_GITHUB_REPO_URL : GITHUB_REPO_URL;
                 setConfirmDialog({
-                    message: `Open the ccstatusline GitHub repository in your browser?\n\n${GITHUB_REPO_URL}`,
+                    message: `Open the ${projectName} GitHub repository in your browser?\n\n${repositoryUrl}`,
+                    operation: 'openRepository',
                     action: () => {
-                        const result = openExternalUrl(GITHUB_REPO_URL);
+                        const result = openExternalUrl(repositoryUrl);
                         if (result.success) {
                             setFlashMessage({
                                 text: '✓ Opened GitHub repository in browser',
@@ -1104,7 +1109,7 @@ export const App: React.FC<AppProps> = ({ codex = false }) => {
                             });
                         } else {
                             setFlashMessage({
-                                text: `✗ Could not open browser. Visit: ${GITHUB_REPO_URL}`,
+                                text: `✗ Could not open browser. Visit: ${repositoryUrl}`,
                                 color: 'red'
                             });
                         }
@@ -1115,6 +1120,7 @@ export const App: React.FC<AppProps> = ({ codex = false }) => {
                 });
                 setScreen('confirm');
                 break;
+            }
             case 'save': {
                 const saveAndExit = async () => {
                     try {
@@ -1372,7 +1378,7 @@ export const App: React.FC<AppProps> = ({ codex = false }) => {
                         message={confirmDialog.message}
                         busy={actionInFlight}
                         onConfirm={() => {
-                            runActionOnce(confirmDialog.action);
+                            runActionOnce(confirmDialog.action, confirmDialog.operation === 'openRepository');
                         }}
                         onCancel={() => {
                             setScreen(getConfirmCancelScreen(confirmDialog));
