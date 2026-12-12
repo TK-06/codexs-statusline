@@ -260,3 +260,10 @@ Read-only readiness found both enable flags and signing/public-key configuration
 
 
 Builder check (2026-12-12): fresh-context /root/builder_check_1773_design reported "nothing important left". Existing architecture and target were approved by the user; implementation continues inline through the master Task11G. Standard hosted behavioral RED remains required before the new focus correction.
+
+
+## Reviewed repair scope, 2026-12-12
+
+After the interim audit, the user explicitly requested the necessary patches. The concrete smoke-startup repair additionally owns codex-rs/arg0/src/lib.rs, reviewed before editing in task11-port1773-r3-smoke-scope-review.md. The repair File Map is the existing71native paths plus that sole owner (72allowed paths); the test-only RED scaffold still has71actual changed paths until the native correction is implemented. Controller changes additionally own the existing .github/workflows/codexs-statusline.yml and codexs/release/workflow.test.cjs for the actual process-boundary isolation fixture, plus the two generated overlay metadata owners. All remain in the existing45-file controller inventory. No other owner, dependency, lock graph, snapshot, ignore, limit, runtime permissions or activation gate changes.
+
+The isolated entry must reuse the exact existing credential purge/Linux hardening and controlled-stack runtime, avoid dotenv and alias setup, preserve ordinary helper routing including Linux descriptor recognition before --, preserve SMOKE_RUNTIME for setup errors and propagate typed smoke failures. Stronger tests must distinguish real dock focus from parked views, synchronous stale callback fencing and nonzero metric baselines. The complete native correction remains gated on actual hosted behavioral RED. CI149 was only formatting failure with native jobs skipped, so it supplies no such exception. The previous71path/52intersection observations and all old receipts remain historical facts; future manifests must bind their actual repair path set.
