@@ -2823,10 +2823,102 @@ Interfaces: buildMainMenuItems(isClaudeInstalled,hasChanges,installation,codex) 
 
 - [x] G0.1: Add synthetic actual-editor regressions for Codex/Claude confirmation and destination, cancellation, failed opener and both clean/dirty menu states. Run only these cases and observe Codex assertions fail before implementation.
 - [x] G0.2: Change only the two existing UI owners; preserve confirmation ordering and ordinary Claude output. Require targeted GREEN, complete App tests and the normal formatter lint/build gates.
-- [ ] G0.3: Verify diff scope, privacy and unrelated user-file hashes; commit/push the three formatter files plus scoped progress. Preserve existing accepted archives; do not overwrite an accepted distribution to preview the new formatter. Record remaining hosted acceptance and native target decision truthfully.
+- [x] G0.3: Verify diff scope, privacy and unrelated user-file hashes; commit/push the three formatter files plus scoped progress. Preserve existing accepted archives; do not overwrite an accepted distribution to preview the new formatter. Record remaining hosted acceptance and native target decision truthfully.
 
 Task 11G0 verification (2026-12-12): added seven actual-menu/confirmation cases before implementation. Observed RED: four assertions failed for the wrong Codex identity/destination; browser activation also remained blocked by the pre-existing all-Codex action guard. Minimal App/MainMenu change selects the Codex fork and permits only the explicitly marked repository action through the existing one-action guard. Package operations retain their default Codex prohibition. Both Vitest App37/37 and the actual Bun App37/37 passed; confirmation, cancel, failed-opener, ordinary Claude destination and clean/dirty menu states are covered. The 21st UI check reported no findings in the two UI owners. Normal lint/type check and build passed.
 
 Local test tooling details: running Vitest itself under Bun caused a Zod import error, and its Node full-suite mode produced native-ESM mock failures; these are not the hosted formatter command. The real CI command is bun test (hosted Bun1.4.5; installed local Bun1.4.2). Replaced a Vitest-only new matcher with equivalent call-count plus argument assertions for Bun compatibility. Full local Bun initially had nine command-worker failures because runtime lookup selected the npm bun.cmd wrapper; resolving the existing actual Bun executable on the child process PATH fixed all nine. Final full local Bun:3189 passed,19 existing Windows skips,1 failure. Remaining unchanged config.test.ts symlink case fails with EPERM at fs.symlinkSync under this Windows account; no assertion, ignore, fixture, system setting or unrelated source was changed. Fresh hosted formatter acceptance remains required; no all-green local-suite claim.
 
 The user selected current stable0.177.3 after the177.1guard correctly stopped on version drift. Read-only source inspection: official58a34cdec07973026e933ce8ee6d436df11d22b9, annotated tag2fa942ab837a7506bdaba759072956717f496a9d, Rust1.99.1,180workspace packages,1342external lock blocks preserved/idempotent,2670official changes,52overlay intersections,54clean/16nonclean textual paths. Sidebar review identifies focused ThreadViews, parked chat readers and per-pane footer allocation as explicit integration risks; no compatibility GREEN is inferred from source inspection. The next native plan will preserve the71-path scope unless a concrete owner expansion is required.
+
+### Task 11G: Codex 0.177.3 port, repository identity and sidebar safety
+
+**Spec:** docs/superpowers/specs/2026-12-12-codexs-0-177-3-port-design.md. The user approved the carried next-port design, requested continuation, explicitly selected0.177.3 and requested the repository-link/sidebar checks. Preserve the selected inline executing-plans method, this master ledger/workspace and one final whole-change reviewer. The fresh177.3builder check reported no important unanswered questions.
+
+**Goal:** Preserve the complete command footer, metrics and editor on official0.177.3, including focused/parked sidebar behavior, then accept a new unsigned Windows archive.
+
+**Architecture:** Deliberately port the reviewed174overlay to exact177.3source, regenerate through unchanged candidate owners and validate exact controller/native/formatter identities. Keep the already accepted174archive and both existing automation branches. This is not automatic conflict repair or production activation.
+
+**Global constraints:** Official58a34cdec07973026e933ce8ee6d436df11d22b9; annotated tag2fa942ab837a7506bdaba759072956717f496a9d; main9b67ddf24c9c8642ceca2f263d4a3f23c14b8798. Formatter d564eb31520b7715f10939869ec77db19726f887/version2.2.32 and product1.0.0. The exact main/helper integrities are pinned in the spec. Rust1.99.1;180workspace/1342external lock blocks;71native/45controller paths. Native edits stay in those71owners; controller edits are only regenerated overlay.json/patch, including the new formatter pin. No expected snapshot, dependency, ignore, normal runtime policy, version floor or limit change. Hosted Rust only, one Cargo job,--release --locked,LTOoff/debug0/TUIopt1,serial full/baseline,INSTA_UPDATE=no; full/baseline240/native180/quick30/formatter20/bundle30/evidence10 minutes; total300/orchestration330. No local Cargo/rustfmt/native execution, installation, PATH/profile/home-config edit, main integration, key/signing/publication or enablement.
+
+**Review Focus:**
+
+1. Switching to/from the docked task list or a retained chat must not keep an inactive footer command running; G3/G4 pin real park/focus transitions and owned cleanup.
+2. A callback queued before parking must not overwrite a captured footer after a quick refocus; G3/G4 pin stale output/ticks with positive controls.
+3. Narrow sidebar/side-pane widths must preserve one command row, warnings and upstream built-in/MCP wrapping; G2/G3/G5 retain actual renderer/measurement assertions.
+4. Changed tag type/object, package layout, current stable, main or ambiguous POST must stop a transition; G1/G5 exercise the actual private dispatch boundary.
+5. A passing filter with missing feature identities or nested child summaries must not certify a release; G2/G5/G6 retain the complete inventory, captured child output and strict evidence owners.
+
+#### Task 11G1: Exact admission and isolation
+
+**Files:** Private task11-port1773-* guard/tests/workspace records in this master workspace; no production policy file changes.
+
+**Interfaces:** Existing assertCurrentStable(frozen,ports) returns the verified current-stable observation. A private177.3adapter additionally requires the exact annotated tag type/object and records it. Existing dispatchFrozen(request,ports) remains the actual create-only receipt/POST owner; the adapter must pass its verified guard through that owner. Consume the user target decision, published formatter pin and C4base; produce clean controller/native roots and an admission report.
+
+- [x] G1.1: Write Node regressions for exact177.3pass, earlier/later/prerelease/missing latest, same-source annotated retag, lightweight replacement, package/source/read failure, changed main, existing receipt and uncertain POST. Assert no receipt/POST for rejected admission. Run before implementing the stricter adapter; the old current guard must fail raw-tag assertions, not a missing import.
+- [x] G1.2: Implement only the private current-target/raw-tag adapter and verify the complete boundary suite GREEN. Preserve all old historical guards and receipts; no historical approval is reused.
+- [x] G1.3: Revalidate live source/tag/npm/main/formatter identities. Native worktree creation was attempted through the task tool; it returned not-a-git-repository from task home. Use the existing owned Git stores/manual fallback for controller c1773 on automation/update-controller-0.177.3 from C4 and detached official r1773 from58a34c. Verify roots, clean indexes, direct bases, ignored workspace ownership, unchanged C4/N4/source hashes and user-file hashes. No local Rust setup or build.
+- [x] G1.4: Run the unchanged complete controller Node gate as a source-preserving baseline; record actual failures if any. Expected: positive per-file discovery and no failed/cancelled/skipped/todo results. Complete with a verifier binding actual controller/native roots, not an inferred wrapper HEAD.
+
+#### Task 11G2: Bounded native compatibility port
+
+**Files:** Only the71native paths in the spec. Controller metadata remains unchanged until G3/G4 regeneration.
+
+**Interfaces:** Consume official177.3plus the reviewed C4 raw patch. Produce a private seed with direct official parent, an exact sorted changed-path list and binary/full-index patch. New focus behavior is left unimplemented until G3 observes RED.
+
+- [x] G2.1: Recheck actual applicability54/70non-lock paths,16nonclean owners and all52upstream intersections. Apply non-lock overlay with three-way/index support in the owned root. Preserve the official lockfile.
+- [x] G2.2: Resolve mapped conflicts against both deltas. Preserve177.3CLI credential/arg0/feature semantics, ThreadViews/routing/permission events, provider focus rules, sidebar grouping/search/navigation, measured pane widths and captured footers. Adapt fixtures/types to actual APIs; do not add compatibility shims or delete assertions.
+- [x] G2.3: Refresh only the180declared workspace versions, preserving1342external blocks byte for byte and idempotence. Verify actual71path subset, zero expected-snapshot modifications, all carried test identities/functions, raw whitespace and absence of real captures/private fixture paths.
+- [x] G2.4: Commit the private mapped seed, retaining official58a34c as its direct parent. This is uncompiled preparation, not behavioral GREEN.
+
+#### Task 11G3: Sidebar focus regression scaffold and hosted RED
+
+**Files:** Mapped chatwidget/status_line_command_integration_tests.rs and necessary existing mapped fixture adapters; generated overlay.json/patch and scoped docs. No production focus correction yet.
+
+**Interfaces:** Use existing Harness, injected runner/cancellation/cleanup channels, actual park_view and view_id park/refocus transitions. Adapt captured tests to the actual status_line_content used by177.3side_pane rendering.
+
+- [x] G3.1: Add status_line_command_park_cancels_and_keeps_captured_line: complete a line, start owned work, park the real widget, require cancellation, no periodic starts while parked and preservation of the captured line; release cleanup before shutdown.
+- [x] G3.2: Add status_line_command_park_rejects_queued_output_and_tick: capture real output/tick metadata before park, park/refocus, deliver old events and require unchanged captured/current output and no new run. Deliver fresh events afterward as positive controls.
+- [x] G3.3: Add status_line_command_refocus_uses_current_thread_and_width: refocus, render a narrower pane, change only synthetic current-thread state and require fresh payload/width, one active run and unchanged unrelated totals/baselines. Retain the existing focused/unfocused captured one-row test and command-disabled native/provider wrapping test, adapting only their removed capture API.
+- [x] G3.4: Generate preparationB, nativeN and finalC through unchanged prepareCandidate/verifyCandidate; independently regenerate under C and require identical tree/raw patch/provenance. Freeze45controller hashes and the new formatter pin. Run the complete15-file Node and unchanged PowerShell suites; verify exact scope before ordinary automation ref commits/pushes.
+- [ ] G3.5: Rehearse the real resolver, then dispatch one feature-only hosted RED run on exact C/N. Inspect initial admission once and give the user its link. Required RED is the new focus assertions executing and failing; compilation/resource/filter failures must be diagnosed separately and cannot authorize the behavioral fix. No full-suite RED build is needed.
+- [ ] G3.6: Collect the actual completed original artifact. If the new assertions pass, investigate the premise rather than changing correct code. Otherwise preserve exact failure output and identities before G4.
+
+#### Task 11G4: Focus ownership correction and reproducible final freeze
+
+**Files:** Mapped chatwidget/constructor.rs and status_line_command_glue.rs; mapped tests if a real fixture adaptation is required; generated metadata and docs only.
+
+**Interfaces:** Parking preserves the accepted captured line and metrics but synchronously fences callbacks; a disabled submission cancels/awaits the owned scheduler. Focused refresh may re-enable only with current measured width and current-thread snapshot.
+
+- [ ] G4.1: After G3 behavioral RED, add the minimal parked-view hook, focused enabling/width guard and output/tick fencing. Keep the saved provider selection, upstream park behavior, bounded cleanup and session/token/speed/clock/compaction state.
+- [ ] G4.2: Regenerate private seed/B/N/finalC and independent proof from official177.3. Require identical tree/raw patch,180workspace/1342external invariants and exact71path scope. Do not substitute proof-only native into old receipts.
+- [ ] G4.3: Run complete local controller gates, unchanged archive/coordinator/enrollment/installer suites, source/assertion/privacy/ancestry checks and final45hash freeze. Commit/push only ordinary automation refs and scoped progress; revalidate latest/tag/source/npm/main immediately before publication.
+
+#### Task 11G5: Fresh parallel source acceptance
+
+**Files:** Frozen sources are read-only; private dispatch/evidence records and progress only.
+
+**Interfaces:** Consume final C/N, official177.3and formatterd564eb3. Produce six original authenticated source references plus the exact native/formatter artifact identities.
+
+- [ ] G5.1: Revalidate current target, raw tag, packages, main, source refs and resolver. Dispatch feature, cleanup(full/config/build) and formatter/quick in parallel through the actual tested create-only boundary. Record exact POST run IDs and inspect resolver admission once; user monitors completion.
+- [ ] G5.2: On completion collect the original artifacts through unchanged collectPreBundleEvidence. Require every carried154feature identity and all new focus identities also passing unfiltered full, actual discovery and approved ignore identities, matching wrapper/primary counts, no nested filtered child summaries, complete config and CLI version/build. Do not infer pass counts or reuse174receipts.
+- [ ] G5.3: Fix only diagnosed mapped failures with the required test-first evidence; regenerate identities and repeat affected exact-source acceptance when a product commit changes. Do not weaken snapshots, filters, assertions, ignores, timeouts or limits.
+
+#### Task 11G6: Actual bundle/archive, one fresh review and handoff
+
+**Files:** Existing public evidence/packaging owners are unchanged; private records/progress only unless a scoped material review finding requires correction.
+
+**Interfaces:** Six source refs -> real extracted Windows bundle -> seven refs plus actual distribution -> canonical exact-archive evidence -> review-adjudicated unsigned checkpoint.
+
+- [ ] G6.1: Recheck current target/main/source/artifact lifetime (at least3hours) before every reuse. Collect source refs and run real Windows bundle/update/recovery/privacy/width/cleanup acceptance using exact accepted artifacts.
+- [ ] G6.2: Append the actual completed bundle ref/distribution without replacing original refs. Dispatch evidence scope, then collect/hash actual archive and every canonical hosted/local sidecar; require all eight suites and exact source/product/formatter/archive identities.
+- [ ] G6.3: Dispatch one fresh whole-change reviewer covering the entire final controller/main and native/official ranges, all52upstream intersections, sidebar obligations and ledger rulings. Regrade findings, fix material ones in one observed RED/GREEN pass, rerun complete affected gates, adjudicate every declined judgment and record deferred minors.
+- [ ] G6.4: Verify final readiness and record the unsigned checkpoint. Preserve workspaces/branches/174fallback/proofs. Signing/main/manual-initial publication/enable flags remain Task11Steps5-6, and global enrollment/manual observations/second signed adoption remain Task12. No automatic-update/global-install completion claim.
+
+**Plan self-review:** Exact target/tag/npm/main and new formatter ->G1/G4/G5;16conflicts/52intersections and lock/type adaptation ->G2; parked focus/stale callbacks/current width ->G3/G4; source inventory and actual discovery ->G2/G5; exact archive and one review ->G6. All five Review Focus conditions have named owning checks. Existing preparation/verification/evidence APIs and limits are retained. The user chose inline execution; standing working agreement authorizes necessary implementation/Git/CI without another routine go-ahead. A new owner, target or substantive policy change still needs concrete review. Standard hosted RED ordering is selected; no TDD exception is inferred.
+
+Task11G3 source/scaffold freeze (2026-12-12): reconciled nine native files/ten three-way conflict blocks within the approved71 paths. Kept all381 carried fork function names, exact official177.3 parent and all existing snapshots. The180 workspace-only lock entries were refreshed; all1342 external source-bearing blocks remain byte-identical/idempotent. Native smoke follows the current async arg0 owner; shutdown walks every current/parked view plus the voice owner. The three new synthetic actual-widget tests cover parked cancellation/retained output, stale pre-park output/ticks and current-thread width on refocus. Production focus correction is deliberately not implemented before hosted behavioral RED.
+
+Reproducibility: preparation B 180e6e5c899bebfbcd4e79707bc8265a11596f61, native N 84ee52cff2efeb1b97a722facf4cb6d56f904ba0 on automation/upstream/0.177.3-180e6e5c899b, final C 7e9d5fb406c6f2e2b9bd3967ee67f0586b486d59 on automation/update-controller-0.177.3. Independent regeneration under C has exactly the same tree 7ede819b486d6b673a27f6c8705a3a39227f9971 and raw overlay 519724 bytes/SHA256 37ea990ba6d16d30c4275c83c3a6f190a0ec2f543a048738b79f3290dd665ed1. All45 controller hashes are frozen; only overlay.json/patch changed from accepted C4. Ordinary automation pushes were read back; main, prior174 branches/archive, private seed and proof remain preserved. Formatter pin d564eb31520b7715f10939869ec77db19726f887 includes the own-repository link fix; its ordinary fork workflow passed: https://github.com/TK-06/codexs-statusline/actions/runs/48965596145.
+
+Fresh final local gates:879/879 controller tests across the actual complete15-file owner,107/107 PowerShell assertions (Archive23/Coordinator18/Enrollment20/Installer46),102/102 private current-target/raw-tag/create-only-dispatch checks, plus exact scope/provenance/privacy/raw-patch proof. Sandbox execution-policy visibility hid CurrentUser RemoteSigned and blocked initial shim tests with UnauthorizedAccess; invalid/overlapping attempts were stopped and excluded. The final complete runs used the ordinary user context without changing execution policy, source, assertions or limits. Actual workflow resolver/selector rehearsal passed for one feature-only request labeled port1773-focus-red. Hosted compilation and the new behavioral RED remain pending; a compile/resource failure does not authorize the focus fix. No local Cargo/rustfmt/native execution, global install, signing, activation, main integration or production policy change. The earlier unchanged local Bun symlink EPERM remains separately documented under G0.
