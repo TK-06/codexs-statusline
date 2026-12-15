@@ -50,3 +50,13 @@ The [full run](https://github.com/TK-06/codexs/actions/runs/49135921682) execute
 The effective native map now covers 76 paths. The additions beyond the previous 72 are app/side_focus.rs, app/conversation_workspace.rs, app/agents_overview.rs and app/tests/new_session_tests.rs under codex-rs/tui/src. These own keyboard and mouse input, dock entry and return, and the shared handoff assertion. The expected inline text stays identical for both callers.
 
 The isolated probe strips both terminal credentials before runtime creation, skips dotenv and PATH aliases, and shares the normal runtime builder. The Windows runner checks cancellation before launch and before resuming a suspended child. Parking or entering the dock invalidates callbacks and retains the last footer. The focused fallback preserves links, and losing the footer row clears its measured width. Both normal and error exits wait for footer cleanup. No CI limit has changed.
+
+### 0.177.4 footer corrections after the December 15 runs
+
+[Feature run 49556095286](https://github.com/TK-06/codexs/actions/runs/49556095286) passed 170 of 172 tests. [Full run 49556129113](https://github.com/TK-06/codexs/actions/runs/49556129113) passed 6,925 tests with three failures and eight ignored. Both runs failed on inactive fallback links and work scheduled after the footer row disappeared. The full run also lost the muted rows when switching panes. The CLI version and smoke checks and all 536 configuration tests passed.
+
+- The default composer shortcut now requires a focused pane. An inactive fallback keeps its visible label without a clickable hyperlink.
+- A transition from a measured footer to no row invalidates queued work, even when the same width returns immediately. A resize that still has a row retains the existing refit behavior.
+- Parking a conversation or changing dock focus refreshes the command scheduler alone. This preserves the inactive pane’s rendered status for reflow.
+
+The three source files are already in the 76-path map. The original assertions, snapshots and CI limits are unchanged.
