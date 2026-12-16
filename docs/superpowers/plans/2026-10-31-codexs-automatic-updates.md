@@ -3002,4 +3002,22 @@ All 883 Node tests, 107 PowerShell assertions and 125 preparation checks passed.
 - [x] Preserve the inactive pane’s status when parking, propagate unfocused rendering options and cancel pending command work when the measured row disappears. Only three existing Rust files changed. Keep all snapshot expectations and test assertions intact.
 - [x] Reconstruct native 97714beb511173c4d330240f2438a5f81dc6a719 from preparation 4979c0f03358e7f3c4d566353e19ffb67164e43c. Final controller d757f2deb6c89a5067a568ef89ba85292bd06776 reproduced tree d62e3e14c6da94f53df18de9c6236d434a13c9f4 and the 570,638-byte patch with SHA-256 0d09a6e29e77505a70fccb129818f8e1d134382896845ce82d4a36e00981be74. All 883 Node tests, 107 PowerShell assertions and 125 preparation checks passed.
 - [x] Verify both hosted workflow requests selected this candidate with the pinned baseline and formatter.
-- [ ] Confirm completed Windows results for [feature](https://github.com/TK-06/codexs/actions/runs/49597986507) and [full, config and CLI build](https://github.com/TK-06/codexs/actions/runs/49598022220) before advancing to acceptance.
+- [x] Confirm completed Windows results for [feature](https://github.com/TK-06/codexs/actions/runs/49597986507) and [full, config and CLI build](https://github.com/TK-06/codexs/actions/runs/49598022220) before advancing to acceptance.
+
+### Task 11I · December 17 · Port the verified 0.177.4 changes to 0.178.0
+
+The user selected 0.178.0 after the latest-version check stopped further 0.177.4 acceptance. Retain native 97714beb511173c4d330240f2438a5f81dc6a719 and controller d757f2deb6c89a5067a568ef89ba85292bd06776 as the previous checkpoint. The authenticated Windows results show 172 feature passes, 6,928 full passes with eight ignored, 536 configuration passes and a successful CLI build. All three footer regressions passed. This checkpoint has no bundle or release approval.
+
+Use the 0.177.4 design and its amended 76 native paths, 45 controller files and this plan. Keep the formatter at d564eb31520b7715f10939869ec77db19726f887, product 1.0.0 and main at 9b67ddf24c9c8642ceca2f263d4a3f23c14b8798. Preserve the sidebar, metrics, caller directory, single-row behavior, snapshot expectations, workflow budgets, stable checks and hosted-only Rust execution. Signing, activation and installation remain separate.
+
+- [x] I1. Verify rust-v0.178.0, tag fa33ba54c77c5b3075b8502471d26b9d95896309, source 1009efd55b938f3e7c7e04d2ca19e4e54b2d389d, Rust 1.99.1, npm package and Windows helper integrity. Create isolated controller and native worktrees.
+- [x] I2. Apply the previous overlay, review all intersections and regenerate only workspace versions in the official lockfile.
+- [x] I3. Verify source inventory, unchanged external dependencies, controller tests and exact independent reconstruction.
+- [x] I4. Publish the automation branches and verify the feature and full/config/build requests against the frozen commits.
+- [ ] I5. Verify completed hosted outcomes before the formatter, bundle, archive and final review steps.
+
+The 0.178.0 source comparison touched 53 of the 76 overlay files. Eleven files needed manual conflict resolution. The compatibility review also caught a stale sidebar lookup, now using the active task’s agent list. No expected snapshots changed. The new workspace contains 181 packages. All 1,349 external lockfile entries match upstream.
+
+The first three PowerShell attempts stopped at worker readiness, synthetic enrollment fixture setup and the throttled-worker timeout respectively. The same four suites passed all 107 assertions in isolation with unchanged deadlines. All 883 Node tests and 125 guard checks passed. Two reconstructions reproduced tree 874c0af775d534ae94028897435190cfd5fd09d1 and patch SHA-256 a4ecb52f514009e3172114a06b8c9fede35b62a7a9157879091c386aeb4676a1.
+
+Published controller fa14e9901123fbaec4bd2ac983ae43a63fb91388 and native 834f7c13d8d7f68fe83eef34d5958b2967cf6084 on their 0.178.0 automation branches. Both [feature](https://github.com/TK-06/codexs/actions/runs/49935865900) and [full, config and build](https://github.com/TK-06/codexs/actions/runs/49935893857) resolved the expected inputs and test groups. Windows compilation and test results remain pending.
