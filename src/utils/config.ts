@@ -15,7 +15,6 @@ import {
     needsMigration
 } from './migrations';
 import { getPackageVersion } from './terminal';
-import { upgradeLegacyWidgetTypes } from './widgets';
 
 // Use fs.promises directly (always available in modern Node.js)
 const readFile = fs.promises.readFile;
@@ -295,6 +294,8 @@ export async function loadSettings(options: { codex?: boolean } = {}): Promise<S
             await writeSettingsJson(rawData, paths);
         }
 
+        // Widgets import config through claude-settings. Wait until load time to initialize the registry.
+        const { upgradeLegacyWidgetTypes } = await import('./widgets');
         const settings = options.codex ? preserveCodexSettings(rawData, result.data) : result.data;
         return {
             ...settings,
