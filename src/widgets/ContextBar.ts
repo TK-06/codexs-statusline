@@ -11,6 +11,7 @@ import {
     sanitizeCodexCommonFields
 } from '../utils/codex-input';
 import { getContextWindowMetrics } from '../utils/context-window';
+import { formatTokens } from '../utils/format-tokens';
 import {
     getContextConfig,
     getModelContextIdentifier
@@ -19,7 +20,6 @@ import {
     formatPercent,
     resolveNumberFormat
 } from '../utils/number-format';
-import { formatTokens } from '../utils/renderer';
 import { makeUsageProgressBar } from '../utils/usage';
 
 import { formatRawOrLabeledValue } from './shared/raw-or-labeled';

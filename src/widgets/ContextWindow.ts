@@ -10,12 +10,12 @@ import {
     sanitizeCodexCommonFields
 } from '../utils/codex-input';
 import { getContextWindowSize } from '../utils/context-window';
+import { formatTokens } from '../utils/format-tokens';
 import {
     getContextConfig,
     getModelContextIdentifier
 } from '../utils/model-context';
 import { resolveNumberFormat } from '../utils/number-format';
-import { formatTokens } from '../utils/renderer';
 
 import { formatRawOrLabeledValue } from './shared/raw-or-labeled';
 

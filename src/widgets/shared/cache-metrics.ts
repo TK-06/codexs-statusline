@@ -8,8 +8,8 @@ import {
     getContextWindowTurnCacheTokens,
     type TurnCacheTokens
 } from '../../utils/context-window';
+import { formatTokens } from '../../utils/format-tokens';
 import { formatPercent } from '../../utils/number-format';
-import { formatTokens } from '../../utils/renderer';
 
 // Resolves the cache token triple for either scope:
 // - turn: Claude Code's live status JSON (context_window.current_usage)

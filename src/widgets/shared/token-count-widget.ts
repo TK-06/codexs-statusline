@@ -6,8 +6,8 @@ import type {
     WidgetEditorDisplay,
     WidgetItem
 } from '../../types/Widget';
+import { formatTokens } from '../../utils/format-tokens';
 import { resolveNumberFormat } from '../../utils/number-format';
-import { formatTokens } from '../../utils/renderer';
 
 import { isHidden } from './hideable';
 import { formatRawOrLabeledValue } from './raw-or-labeled';

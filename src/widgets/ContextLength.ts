@@ -6,8 +6,8 @@ import type {
     WidgetItem
 } from '../types/Widget';
 import { getContextWindowContextLengthTokens } from '../utils/context-window';
+import { formatTokens } from '../utils/format-tokens';
 import { resolveNumberFormat } from '../utils/number-format';
-import { formatTokens } from '../utils/renderer';
 
 import { formatRawOrLabeledValue } from './shared/raw-or-labeled';
 
