@@ -3020,4 +3020,18 @@ The 0.178.0 source comparison touched 53 of the 76 overlay files. Eleven files n
 
 The first three PowerShell attempts stopped at worker readiness, synthetic enrollment fixture setup and the throttled-worker timeout respectively. The same four suites passed all 107 assertions in isolation with unchanged deadlines. All 883 Node tests and 125 guard checks passed. Two reconstructions reproduced tree 874c0af775d534ae94028897435190cfd5fd09d1 and patch SHA-256 a4ecb52f514009e3172114a06b8c9fede35b62a7a9157879091c386aeb4676a1.
 
-Published controller fa14e9901123fbaec4bd2ac983ae43a63fb91388 and native 834f7c13d8d7f68fe83eef34d5958b2967cf6084 on their 0.178.0 automation branches. Both [feature](https://github.com/TK-06/codexs/actions/runs/49935865900) and [full, config and build](https://github.com/TK-06/codexs/actions/runs/49935893857) resolved the expected inputs and test groups. Windows compilation and test results remain pending.
+Published controller fa14e9901123fbaec4bd2ac983ae43a63fb91388 and native 834f7c13d8d7f68fe83eef34d5958b2967cf6084 on their 0.178.0 automation branches. Both [feature](https://github.com/TK-06/codexs/actions/runs/49935865900) and [full, config and build](https://github.com/TK-06/codexs/actions/runs/49935893857) resolved the expected inputs and test groups. The 0.178.0 Windows runs passed 172 feature tests, 7,029 full tests with eight ignored, 537 configuration tests and the CLI build. [Formatter acceptance](https://github.com/TK-06/codexs/actions/runs/50155006592) passed 3,207 tests. Pre-bundle verification rejected the changed set of ignored tests. A diagnostic replay confirmed the correction. The user selected the latest stable release before publication. Keep 0.178.0 as a source checkpoint with bundle and archive acceptance incomplete.
+
+### Task 11J · December 19 · Port the footer and sidebar to 0.179.0
+
+Use the same 76 native paths, 45 controller files and master plan as Task 11I. Preserve the prior worktrees, formatter pin, main branch, snapshots and CI budgets. Rust builds and tests run on hosted Windows only. Signing and installation remain separate.
+
+- [x] J1. Verify rust-v0.179.0, tag d87013953bd3d917a546894a1c92ad5926d7f200, source def35dcf1e9d26e96d542cbe87d9db15d088cb6b, Rust 1.99.1 and both npm packages. Create isolated worktrees.
+- [x] J2. Review the 45 overlapping files. Resolve three conflicts in event dispatch, the side-chat archive test and the composer. Preserve upstream keyboard and archive handling, retained footer cleanup and width measurement. Refresh only workspace versions. All 1,348 external lockfile entries match upstream.
+- [x] J3. Bind the manual export skip to the exact source and version pairs for 0.178.0 and 0.179.0. Four regression tests failed before the fix. All 112 verifier tests passed after it. Reconstruct tree 52794dd22372b98482968081dbfbc6f2de90f9b3 twice and compare the full patch byte for byte.
+- [x] J4. Verify all local controller tests, publish the two automation branches and verify the selected Windows jobs.
+- [ ] J5. Verify the completed feature, full, config and CLI results before formatter, bundle and archive acceptance.
+
+The coordinator fixture first failed with a Windows sharing violation on worker-pid. The synthetic worker now closes a temporary file before renaming it. The readiness deadline and process cleanup checks are unchanged. All 107 PowerShell assertions, 892 Node tests and 125 guard checks passed.
+
+Published controller 90de8547f38a9a31dc7930c9d59913d824c33151 and native 60d7c94f1aac9c1f83b1ff9221b04a91dd8ec432. The [feature](https://github.com/TK-06/codexs/actions/runs/50426831013) and [full, config and build](https://github.com/TK-06/codexs/actions/runs/50426845727) resolvers selected the expected inputs. Hosted Rust results remain pending.
