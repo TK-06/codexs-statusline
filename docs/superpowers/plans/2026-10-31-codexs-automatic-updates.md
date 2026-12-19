@@ -3034,4 +3034,11 @@ Use the same 76 native paths, 45 controller files and master plan as Task 11I. P
 
 The coordinator fixture first failed with a Windows sharing violation on worker-pid. The synthetic worker now closes a temporary file before renaming it. The readiness deadline and process cleanup checks are unchanged. All 107 PowerShell assertions, 892 Node tests and 125 guard checks passed.
 
-Published controller 90de8547f38a9a31dc7930c9d59913d824c33151 and native 60d7c94f1aac9c1f83b1ff9221b04a91dd8ec432. The [feature](https://github.com/TK-06/codexs/actions/runs/50426831013) and [full, config and build](https://github.com/TK-06/codexs/actions/runs/50426845727) resolvers selected the expected inputs. Hosted Rust results remain pending.
+Published controller 90de8547f38a9a31dc7930c9d59913d824c33151 and native 60d7c94f1aac9c1f83b1ff9221b04a91dd8ec432. The [feature](https://github.com/TK-06/codexs/actions/runs/50426831013) and [full, config and build](https://github.com/TK-06/codexs/actions/runs/50426845727) resolvers selected the expected inputs. The feature job stopped with E0061 before any tests ran. Configuration passed all 545 tests.
+
+#### 0.179.0 fixture repair
+
+- [x] Confirm both missing arguments against the upstream declarations. Supply a mutable daemon update task slot to the exit fixture and the system motion mode to the project trust fixture. Only three test lines changed. All production files and snapshot expectations are unchanged.
+- [x] Reconstruct tree edc0e1dc5991b120f21d6644b78bbc364f42ecd9 twice and verify identical patch bytes, 892 Node tests, 107 PowerShell assertions and 125 guard checks.
+- [x] Publish controller f5bc7a47c664f0bd2602afd6ba3e7ef0a2538634 and native dd1135d2764f88c9fa98f195ca4780ecc9808c13. Confirm the pinned inputs on the [feature run](https://github.com/TK-06/codexs/actions/runs/50442410728) and [full, config and build run](https://github.com/TK-06/codexs/actions/runs/50442426513).
+- [ ] Verify completed Windows results on these revisions before J5 can advance. The earlier configuration pass applies only to the original candidate.
