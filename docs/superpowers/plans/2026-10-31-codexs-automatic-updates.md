@@ -3042,3 +3042,12 @@ Published controller 90de8547f38a9a31dc7930c9d59913d824c33151 and native 60d7c94
 - [x] Reconstruct tree edc0e1dc5991b120f21d6644b78bbc364f42ecd9 twice and verify identical patch bytes, 892 Node tests, 107 PowerShell assertions and 125 guard checks.
 - [x] Publish controller f5bc7a47c664f0bd2602afd6ba3e7ef0a2538634 and native dd1135d2764f88c9fa98f195ca4780ecc9808c13. Confirm the pinned inputs on the [feature run](https://github.com/TK-06/codexs/actions/runs/50442410728) and [full, config and build run](https://github.com/TK-06/codexs/actions/runs/50442426513).
 - [ ] Verify completed Windows results on these revisions before J5 can advance. The earlier configuration pass applies only to the original candidate.
+
+#### December 21 ? Cloud navigation and feature test isolation
+
+- [x] Review both December 19 runs. The CLI build and configuration passed. The full suite passed 7,169 tests with eight ignored and one failure. Two Cloud navigation scenarios shared three inline snapshot assertions. The feature job reached its three-hour limit with two exit cleanup tests outstanding. Both passed in the serial full suite.
+- [x] Add `codex-rs/tui/src/app/tests/cloud_rows_tests.rs` as the 77th native path. Wrap only the shared assertions in `insta::allow_duplicates!`. Verify identical assertion bodies and expected strings. Keep the sign-in assertion unchanged.
+- [x] Set `RUST_TEST_THREADS=1` only in the feature runner. The regression first observed four threads and now confirms one for feature and the inherited value for other scopes. Keep CI jobs parallel and all deadlines unchanged.
+- [x] Reproduce tree `f5e9d980662e0c8673222b9398eb0f0582e7e4e2` twice. Verify 892 Node tests, 107 PowerShell assertions and 125 guard checks. Preserve the existing formatter pin. The separate [formatter CI](https://github.com/TK-06/codexs-statusline/actions/runs/50448824480) passed 3,207 tests on `3e42439`.
+- [x] Publish controller `8f29a2f1ab1ca1ce09cbe6aa560df89684d27268` and native candidate `ac78d25987a552b8d86534869398b465238ac82d`. Verify both workflow inputs and matrices for the [feature retry](https://github.com/TK-06/codexs/actions/runs/50734880285) and [full, configuration and build retry](https://github.com/TK-06/codexs/actions/runs/50734911082).
+- [ ] Verify all four hosted results for this candidate before advancing J5.
